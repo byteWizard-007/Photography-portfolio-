@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Lumina Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="antialiased pt-32 overflow-x-hidden">
+
+  <!-- Nav -->
+  <nav class="navbar w-full fixed top-0 z-50 flex justify-between items-center py-6 px-10 scrolled">
+    <div class="logo font-heading text-2xl font-semibold tracking-wide"><a href="index.html">Lumina.</a></div>
+    <ul class="nav-links hidden md:flex gap-10">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container mx-auto px-6 mb-32">
+    <div class="text-center mb-20 scroll-reveal">
+      <h1 class="font-heading text-6xl text-gray-900 mb-6">Bespoke Services.</h1>
+      <p class="text-gray-500 max-w-2xl mx-auto">Tailored photographic experiences designed for the most discerning clients.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      <!-- Service Box -->
+      <div class="glass-panel p-10 rounded-3xl scroll-reveal">
+        <h3 class="font-heading text-3xl mb-4 text-gray-900">Wedding & Elopement</h3>
+        <p class="text-gray-600 mb-6">Comprehensive full-day coverage with a focus on candid storytelling and fine art portraiture.</p>
+        <ul class="text-sm text-gray-500 space-y-2 mb-8 border-l-2 border-gray-200 pl-4">
+          <li>Two Lead Photographers</li>
+          <li>800+ Retouched Images</li>
+          <li>Premium Heirloom Album</li>
+        </ul>
+        <a href="pricing.html" class="btn-premium w-full text-center">View Pricing</a>
+      </div>
+      <!-- Service Box -->
+      <div class="glass-panel p-10 rounded-3xl scroll-reveal" style="transition-delay: 100ms;">
+        <h3 class="font-heading text-3xl mb-4 text-gray-900">Commercial & Fashion</h3>
+        <p class="text-gray-600 mb-6">High-end editorial imagery to elevate your brand identity and captivate your audience.</p>
+        <ul class="text-sm text-gray-500 space-y-2 mb-8 border-l-2 border-gray-200 pl-4">
+          <li>Studio or Location Shoots</li>
+          <li>Full Creative Direction</li>
+          <li>Commercial Licensing</li>
+        </ul>
+        <a href="pricing.html" class="btn-premium w-full text-center">View Pricing</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

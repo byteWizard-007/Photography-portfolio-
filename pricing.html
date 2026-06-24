@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing | Lumina Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="antialiased pt-32 overflow-x-hidden">
+
+  <!-- Nav -->
+  <nav class="navbar w-full fixed top-0 z-50 flex justify-between items-center py-6 px-10 scrolled">
+    <div class="logo font-heading text-2xl font-semibold tracking-wide"><a href="index.html">Lumina.</a></div>
+    <ul class="nav-links hidden md:flex gap-10">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container mx-auto px-6 mb-32">
+    <div class="text-center mb-20 scroll-reveal">
+      <h1 class="font-heading text-6xl text-gray-900 mb-6">Investment.</h1>
+      <p class="text-gray-500 max-w-2xl mx-auto">Transparent pricing for unparalleled artistic vision.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <!-- Pricing Tier -->
+      <div class="glass-panel p-10 rounded-3xl text-center scroll-reveal">
+        <h3 class="text-gray-500 uppercase tracking-widest text-sm mb-4">Portrait</h3>
+        <div class="font-heading text-5xl text-gray-900 mb-6">$850</div>
+        <ul class="text-gray-600 space-y-4 mb-8">
+          <li>2 Hours Coverage</li>
+          <li>Location of Choice</li>
+          <li>50 Retouched Edits</li>
+          <li>Online Gallery</li>
+        </ul>
+        <a href="booking.html" class="btn-premium w-full">Book Now</a>
+      </div>
+      <!-- Pricing Tier (Featured) -->
+      <div class="glass-panel p-10 rounded-3xl text-center shadow-2xl border border-gray-300 transform scale-105 scroll-reveal" style="transition-delay: 100ms; background: var(--color-white);">
+        <h3 class="text-gray-900 uppercase tracking-widest text-sm mb-4 font-semibold">Wedding Premium</h3>
+        <div class="font-heading text-5xl text-gray-900 mb-6">$4,500</div>
+        <ul class="text-gray-600 space-y-4 mb-8">
+          <li>Full Day Coverage</li>
+          <li>Two Photographers</li>
+          <li>800+ Retouched Edits</li>
+          <li>Luxury Layflat Album</li>
+          <li>Engagement Session</li>
+        </ul>
+        <a href="booking.html" class="btn-premium w-full bg-gray-900 text-white hover:text-gray-900">Inquire Date</a>
+      </div>
+      <!-- Pricing Tier -->
+      <div class="glass-panel p-10 rounded-3xl text-center scroll-reveal" style="transition-delay: 200ms;">
+        <h3 class="text-gray-500 uppercase tracking-widest text-sm mb-4">Editorial</h3>
+        <div class="font-heading text-5xl text-gray-900 mb-6">$2,200</div>
+        <ul class="text-gray-600 space-y-4 mb-8">
+          <li>Half Day Studio</li>
+          <li>Creative Direction</li>
+          <li>Commercial License</li>
+          <li>High-Res Deliverables</li>
+        </ul>
+        <a href="booking.html" class="btn-premium w-full">Book Now</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

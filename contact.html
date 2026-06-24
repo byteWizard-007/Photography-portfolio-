@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Lumina Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="antialiased pt-32 overflow-x-hidden">
+
+  <!-- Nav -->
+  <nav class="navbar w-full fixed top-0 z-50 flex justify-between items-center py-6 px-10 scrolled">
+    <div class="logo font-heading text-2xl font-semibold tracking-wide"><a href="index.html">Lumina.</a></div>
+    <ul class="nav-links hidden md:flex gap-10">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container mx-auto px-6 mb-32">
+    <div class="max-w-4xl mx-auto glass-panel p-10 md:p-20 rounded-3xl scroll-reveal relative overflow-hidden">
+      <!-- Decorative element -->
+      <div class="absolute -right-20 -top-20 w-64 h-64 bg-rose-100 rounded-full blur-3xl opacity-50 z-0"></div>
+      
+      <div class="relative z-10 text-center mb-12">
+        <h1 class="font-heading text-5xl text-gray-900 mb-4">Let's Create Together.</h1>
+        <p class="text-gray-500">Available worldwide for weddings, editorials, and fine art commissions.</p>
+      </div>
+
+      <form class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="col-span-1 md:col-span-2">
+          <input type="text" placeholder="Full Name" class="w-full bg-white bg-opacity-50 border border-gray-200 rounded-xl px-6 py-4 focus:outline-none focus:border-gray-900 transition-colors">
+        </div>
+        <div>
+          <input type="email" placeholder="Email Address" class="w-full bg-white bg-opacity-50 border border-gray-200 rounded-xl px-6 py-4 focus:outline-none focus:border-gray-900 transition-colors">
+        </div>
+        <div>
+          <input type="text" placeholder="Event Date / Location" class="w-full bg-white bg-opacity-50 border border-gray-200 rounded-xl px-6 py-4 focus:outline-none focus:border-gray-900 transition-colors">
+        </div>
+        <div class="col-span-1 md:col-span-2">
+          <select class="w-full bg-white bg-opacity-50 border border-gray-200 rounded-xl px-6 py-4 focus:outline-none focus:border-gray-900 transition-colors appearance-none">
+            <option value="" disabled selected>Inquiry Type</option>
+            <option value="wedding">Wedding / Elopement</option>
+            <option value="commercial">Commercial / Fashion</option>
+            <option value="portrait">Portrait Session</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="col-span-1 md:col-span-2">
+          <textarea rows="5" placeholder="Tell us about your vision..." class="w-full bg-white bg-opacity-50 border border-gray-200 rounded-xl px-6 py-4 focus:outline-none focus:border-gray-900 transition-colors resize-none"></textarea>
+        </div>
+        <div class="col-span-1 md:col-span-2 text-center mt-4">
+          <button type="submit" class="btn-premium px-12">Submit Inquiry</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
